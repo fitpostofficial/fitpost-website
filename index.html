@@ -176,6 +176,7 @@ cursor:pointer;
 
 .hero{
 min-height:100vh;
+padding-top:100px;
 display:flex;
 align-items:center;
 position:relative;
@@ -216,6 +217,16 @@ font-size:clamp(3rem,7vw,5.5rem);
 line-height:1.05;
 font-weight:900;
 margin-bottom:20px;
+}
+
+.hero-content{
+max-width:650px;
+}
+
+.hero-content span{
+display:block;
+margin-bottom:15px;
+font-size:1.1rem;
 }
 
 .hero-content p{
@@ -518,7 +529,15 @@ color:#94a3b8;
 
 @media(min-width:900px){
 .hero-grid{
-grid-template-columns:1.2fr 1fr;
+display:grid;
+grid-template-columns:55% 45%;
+gap:60px;
+align-items:center;
+}
+.hero-content h1{
+font-size:clamp(3rem,5vw,4.8rem);
+line-height:1.05;
+max-width:650px;
 }
 .contact-grid{
 grid-template-columns:1fr 1fr;
@@ -574,7 +593,7 @@ display:block;
 
 <div class="hero-content reveal">
 <span style="color:var(--primary);font-weight:700;">Transform Your Fitness Journey</span>
-<h1>Build a Stronger, Healthier You with FitPost</h1>
+<h1>Build a Stronger,<br>Healthier You<br>with FitPost</h1>
 <p>
 Personalized fitness programs, expert coaching, nutrition plans, and advanced progress tracking—all designed to help you reach your goals faster.
 </p>
